@@ -1,3 +1,5 @@
 This is my wiki 
 
 madolescent website gang shizzzz
+
+week 1 i have comleted up to milestone 4 and working on 5 
