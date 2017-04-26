@@ -9,6 +9,7 @@ week 3 i have completed milestones 5 and working on milestone 6 i still need a g
 week 4
 
 week4-11
+![](https://github.com/toltek/Capstone/blob/master/docs/week11.png?raw=true)
 i have done almost all the milesstones i have added the sound i have fixed all my layout i have added my about page i have done the new background and fixed the whole layout in general i am not doing the paralax or hamburger and skipping those milestones 
 
 
